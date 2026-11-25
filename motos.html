@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Motos en venta · Nuevas, de ocasión y clásicas · TSJ Motor</title>
+<meta name="description" content="Motos nuevas, de ocasión y clásicas en Porreres, Mallorca. Precio a la vista y revisadas en nuestro taller.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230E0D0B'/%3E%3Ctext x='16' y='23' font-family='Arial Narrow,Arial' font-weight='900' font-size='17' fill='%23E05A2B' text-anchor='middle'%3ETSJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="header">
+  <a class="logo" href="index.html" aria-label="TSJ Motor, inicio"><span class="logo__word">TSJ Motor</span><span class="logo__tag">Porreres · Mallorca</span></a>
+  <nav class="nav" aria-label="Principal"><a href="motos.html" aria-current="page">Motos</a><a href="taller.html">Taller</a><a href="clasicas.html">Clásicas</a><a href="asesoria.html">Asesoría</a><a href="contacto.html">Contacto</a></nav>
+  <div class="header__actions">
+    <a class="header__tel" href="tel:+34666685039">666 68 50 39</a>
+    <a class="btn btn--primary" href="https://wa.me/34666685039?text=Hola%2C%20quiero%20pedir%20cita%20en%20el%20taller." target="_blank" rel="noopener">Pedir cita <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mmenu"><span>Menú</span><i class="menu-btn__icon" aria-hidden="true"></i></button>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" inert>
+  <nav aria-label="Menú móvil"><a href="index.html">Inicio</a><a href="motos.html">Motos</a><a href="taller.html">Taller</a><a href="clasicas.html">Clásicas</a><a href="asesoria.html">Asesoría</a><a href="contacto.html">Contacto</a></nav>
+  <div class="mmenu__foot">
+    <a class="btn btn--accent btn--block" href="https://wa.me/34666685039?text=Hola%2C%20quiero%20pedir%20cita%20en%20el%20taller." target="_blank" rel="noopener">Pedir cita por WhatsApp <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <a class="btn btn--outline btn--block" href="tel:+34666685039">Llamar al 666 68 50 39 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <p class="body-s c-stone">Lunes a viernes, de 07:30 a 15:00. Solo con cita previa.</p>
+  </div>
+</div>
+<main id="main">
+  <section class="page-intro" data-mbar-trigger>
+    <div class="page-intro__main"><p class="crumbs"><a href="index.html">Inicio</a>  /  Motos en venta</p><h1 class="d-xl">Motos en venta</h1></div>
+    <p class="body-l">Nuevas, de ocasión y clásicas. Todas revisadas en nuestro taller antes de salir. Aquí no hay carrito: ven a verlas, pruébalas y decide con calma.</p>
+  </section>
+  <div class="filters" role="region" aria-label="Filtros">
+    <div class="filters__groups">
+      <div class="fgroup" role="group" aria-label="Tipo de moto"><span class="label">Tipo</span><button class="chip" type="button" data-filter="tipo" data-value="todas" aria-pressed="false">Todas</button><button class="chip" type="button" data-filter="tipo" data-value="nueva" aria-pressed="false">Nuevas</button><button class="chip" type="button" data-filter="tipo" data-value="ocasion" aria-pressed="false">Ocasión</button><button class="chip" type="button" data-filter="tipo" data-value="clasica" aria-pressed="false">Clásicas</button></div>
+      <div class="fgroup" role="group" aria-label="Tu carnet"><span class="label">Tu carnet</span><button class="chip" type="button" data-filter="carnet" data-value="todos" aria-pressed="false">Todos</button><button class="chip" type="button" data-filter="carnet" data-value="A1" aria-pressed="false">A1 · B</button><button class="chip" type="button" data-filter="carnet" data-value="A2" aria-pressed="false">A2</button><button class="chip" type="button" data-filter="carnet" data-value="A" aria-pressed="false">A</button></div>
+    </div>
+    <div class="filters__right">
+      <p class="body-s c-stone num" id="count" aria-live="polite">6 motos</p>
+      <label class="select"><span class="sr-only">Ordenar</span><select id="sort"><option value="precio-asc">Precio: de menor a mayor</option><option value="precio-desc">Precio: de mayor a menor</option><option value="anio-desc">Año: más recientes</option><option value="anio-asc">Año: más antiguas</option></select></label>
+    </div>
+  </div>
+  <section class="list-wrap" aria-label="Resultados">
+    <div class="cards" id="list"></div>
+    <div class="empty" id="empty"><p class="d-s" style="color:var(--bone);margin-bottom:12px">Ahora mismo no hay motos con estos filtros</p><p class="body-m" style="margin-bottom:24px">Prueba con otro tipo o carnet, o cuéntanos qué buscas y te avisamos cuando entre una.</p><button class="btn btn--outline" type="button" data-reset>Quitar filtros <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+    <p class="note">Precios y datos de ejemplo. Las motos se pueden reservar, pero no se venden online.</p>
+  </section>
+  <section class="section s-paper" aria-labelledby="why-t">
+    <div class="s-head"><div class="s-head__main"><p class="label c-accent">Por qué comprar en un taller</p><h2 class="d-l reveal" id="why-t" style="max-width:900px">La compras donde la van a cuidar.</h2></div></div>
+    <div class="why">
+      <div><p class="label c-accent">01</p><h3 class="d-s">Revisada punto por punto</h3><p class="body-m c-sdark">Antes de ponerla a la venta, cada moto pasa por nuestro elevador: frenos, neumáticos, electricidad, motor y papeles.</p></div>
+      <div><p class="label c-accent">02</p><h3 class="d-s">Historial a la vista</h3><p class="body-m c-sdark">Te enseñamos qué se le ha hecho y cuándo. Sin historias raras ni kilómetros dudosos.</p></div>
+      <div><p class="label c-accent">03</p><h3 class="d-s">Su taller desde el primer día</h3><p class="body-m c-sdark">Conocemos la moto antes que tú. Sus revisiones, en el mismo sitio donde la compraste.</p></div>
+    </div>
+  </section>
+  <section class="section s-carbon band" aria-labelledby="busca-t">
+    <div class="band__main"><h2 class="d-m" id="busca-t">¿Buscas una moto concreta?</h2><p class="body-l c-stone">Cuéntanos modelo, año y presupuesto. Si no la tenemos, te avisamos cuando entre una que encaje.</p></div>
+    <a class="btn btn--accent" href="https://wa.me/34666685039?text=Hola%2C%20busco%20una%20moto%20concreta%3A%20" target="_blank" rel="noopener">Contarnos qué buscas <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a class="logo" href="index.html" aria-label="TSJ Motor, inicio"><span class="logo__word">TSJ Motor</span><span class="logo__tag">Porreres · Mallorca</span></a>
+      <p class="serif-m">Tu moto, en buenas manos.</p>
+    </div>
+    <div class="footer__cols">
+      <div><p class="label c-stone">Taller</p><p>Carrer del Sol, 12</p><p>Porreres, Mallorca</p><a href="https://goo.gl/maps/iGnfL8tSewBNTZDT8" target="_blank" rel="noopener">Cómo llegar</a></div>
+      <div><p class="label c-stone">Contacto</p><a href="tel:+34666685039">666 68 50 39</a><a href="mailto:info@tsjmotor.es">info@tsjmotor.es</a><a href="https://wa.me/34666685039?text=Hola%2C%20quiero%20pedir%20cita%20en%20el%20taller." target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><p class="label c-stone">Horario</p><p>Lunes a viernes</p><p>07:30 – 15:00</p><p>Solo con cita previa</p></div>
+      <div><p class="label c-stone">Explora</p><a href="index.html">Inicio</a><a href="motos.html">Motos en venta</a><a href="taller.html">Taller</a><a href="clasicas.html">Clásicas</a><a href="asesoria.html">Asesoría</a><a href="contacto.html">Contacto</a></div>
+    </div>
+  </div>
+  <p class="footer__word" aria-hidden="true">TSJ Motor</p>
+  <div class="footer__legal"><p>© <span data-year>2026</span> TSJ Motor · Taller de motos en Porreres, Mallorca</p><nav aria-label="Legal"><a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a></nav></div>
+</footer>
+<div class="mbar" aria-label="Acciones rápidas"><a class="btn btn--accent" href="https://wa.me/34666685039?text=Hola%2C%20quiero%20pedir%20cita%20en%20el%20taller." target="_blank" rel="noopener" >WhatsApp <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a><a class="btn btn--outline" href="tel:+34666685039" >Llamar <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/forms.js"></script>
+</body>
+</html>
