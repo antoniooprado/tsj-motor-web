@@ -40,10 +40,34 @@
     if (menuBtn) { menuBtn.setAttribute('aria-expanded', String(open)); menuBtn.querySelector('span').textContent = open ? 'Cerrar' : 'Menú'; }
     if (mmenu) { if (open) mmenu.removeAttribute('inert'); else mmenu.setAttribute('inert', ''); }
     if (open && header) header.classList.remove('is-hidden');
+    if (window.TSJ && TSJ.lenis) { if (open) TSJ.lenis.stop(); else TSJ.lenis.start(); }
   }
   if (menuBtn) menuBtn.addEventListener('click', function () { setMenu(!document.body.classList.contains('menu-open')); });
   $$('#mmenu a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) { setMenu(false); menuBtn && menuBtn.focus(); } });
+
+  /* ---------- Smooth scroll muy suave (Lenis) ----------
+     lerp: cuanto más bajo, más suave y "flotante" (por defecto 0.1).
+     Solo afecta a la rueda del ratón y al trackpad; en móvil se mantiene el scroll táctil nativo. */
+  (function initSmoothScroll() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var s = document.createElement('script');
+    s.src = 'assets/js/vendor/lenis.min.js';
+    s.onload = function () {
+      if (!window.Lenis) return;
+      T.lenis = new window.Lenis({
+        lerp: 0.07,
+        wheelMultiplier: 0.9,
+        smoothWheel: true,
+        syncTouch: false,
+        autoRaf: true,
+        allowNestedScroll: true,
+        anchors: true // respeta el scroll-padding-top del CSS (altura de la cabecera)
+      });
+      if (document.body.classList.contains('menu-open')) T.lenis.stop();
+    };
+    document.head.appendChild(s);
+  })();
 
   /* ---------- Revelado de titulares grandes ---------- */
   function observeReveals(scope) {
