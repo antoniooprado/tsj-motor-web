@@ -213,6 +213,17 @@
     observeReveals();
   }
 
+  /* ---------- Mapa: solo se carga si el visitante lo pide ---------- */
+  $$('[data-map-load]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = btn.closest('[data-map-src]'), map = box.parentElement;
+      var f = document.createElement('iframe');
+      f.title = 'Ubicación de TSJ Motor en Porreres'; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.src = box.getAttribute('data-map-src');
+      map.classList.add('is-loaded'); map.innerHTML = ''; map.appendChild(f); f.focus();
+    });
+  });
+
   // Año en el pie
   $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

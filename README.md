@@ -11,7 +11,8 @@ Prototipo estático (HTML + CSS + JS, sin compilación) del rediseño de tsjmoto
 | `taller.html` | Taller: servicios, garantía, siniestros, marcas y preguntas frecuentes |
 | `clasicas.html` | Clásicas: servicios, proceso de restauración, galería y clásicas en venta |
 | `asesoria.html` | Asesoría: tasaciones, consultoría online y formulario de consulta |
-| `contacto.html` | Contacto: formulario de cita, datos y mapa |
+| `contacto.html` | Contacto: formulario de cita, datos y mapa (se carga solo al pulsar) |
+| `aviso-legal.html`, `privacidad.html`, `cookies.html` | Textos legales (borrador: completar los campos en naranja) |
 
 Con `vercel.json` (`cleanUrls`) las direcciones quedan sin `.html`: `/taller`, `/contacto`…
 
@@ -40,5 +41,6 @@ Si usas esta opción, cambia también el texto del bloque `.form__ok` (ahora hab
 ## Notas
 - La web lleva `noindex` para que Google no indexe el prototipo.
 - El mapa es un embed de Google Maps buscando "Carrer del Sol 12, Porreres": comprueba que el punto cae en el taller.
-- Los enlaces legales (Aviso legal, Privacidad, Cookies) están vacíos.
+- Las fuentes se sirven desde `assets/fonts` (no se usa Google Fonts) y la web no instala cookies propias.
+- Si se añade analítica u otro servicio con cookies, hay que actualizar `cookies.html` y poner un aviso de consentimiento.
 - Se respeta la preferencia "reducir movimiento" del sistema.
