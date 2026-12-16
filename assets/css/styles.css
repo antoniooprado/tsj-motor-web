@@ -523,11 +523,11 @@ html.lenis, html.lenis body { height: auto; }
    ========================================================= */
 .logo { color: var(--bone); line-height: 0; align-items: flex-start; justify-self: start; }
 .logo__svg, .footer__logo { fill: currentColor; }
-.logo__svg { display: block; height: 56px; aspect-ratio: 388.5 / 187.5; width: auto; transition: opacity .2s var(--ease-out); }
+.logo__svg { display: block; height: 68px; aspect-ratio: 388.5 / 187.5; width: auto; transition: opacity .2s var(--ease-out); }
 .logo:hover .logo__svg { opacity: .85; }
 .footer__brand .logo__svg { height: 84px; }
 .footer__logo { display: block; width: 100%; max-width: 1312px; height: auto; aspect-ratio: 388.5 / 187.5; color: var(--graphite); margin: 72px 0 48px; }
-@media (max-width: 960px) { .logo__svg { height: 42px; } }
+@media (max-width: 960px) { .logo__svg { height: 52px; } }
 @media (min-width: 1100px) { .footer__logo { width: 62%; } }
 
 /* Primera capa de información de privacidad en formularios */
@@ -587,3 +587,6 @@ html.lenis, html.lenis body { height: auto; }
   .ltable tr { display: grid; padding: 14px 0; border-bottom: 1px solid var(--line); }
   .ltable td { border: 0; padding: 2px 0; }
 }
+
+/* Pie sin logo grande: separación entre columnas y línea legal */
+.footer__legal { margin-top: clamp(64px, 8vw, 112px); padding-top: 32px; border-top: 1px solid var(--line); }
